@@ -1,0 +1,2 @@
+ADD = 15
+Binary of 12 = 1100
